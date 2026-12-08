@@ -1,0 +1,1 @@
+# ikinci-el-ara-fiyat-tahmini
